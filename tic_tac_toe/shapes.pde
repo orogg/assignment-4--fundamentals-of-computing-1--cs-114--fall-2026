@@ -2,11 +2,9 @@ void drawBoard() {
   stroke(0);
   strokeWeight(LINE_WEIGHT);
 
-  // Vertical lines
   line(166.67, 0, 166.67, CANVAS_HEIGHT);
   line(333.33, 0, 333.33, CANVAS_HEIGHT);
 
-  // Horizontal lines
   line(0, 166.67, CANVAS_WIDTH, 166.67);
   line(0, 333.33, CANVAS_WIDTH, 333.33);
 }
